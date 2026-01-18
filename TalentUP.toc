@@ -1,0 +1,14 @@
+## Interface: 120000, 110207
+## Title: TalentUP
+## Notes: TallentUP automatically learns new talents on Level Up
+## Author: eXochron
+## IconAtlas: LevelUp-Icon-Arrow
+## Version: @project-version@
+## SavedVariablesPerCharacter: TalentUPSavedVariables
+## Dependencies: Blizzard_PlayerSpells
+## X-Curse-Project-ID:
+## X-Wago-ID: aN0XY9Nj
+
+core.lua
+auto-talent.lua
+ui-arrow.lua

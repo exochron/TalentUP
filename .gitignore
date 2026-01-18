@@ -1,0 +1,6 @@
+.idea/
+.vscode/
+/.release/
+/Libs/
+CHANGELOG.md
+.emmyrc.json
