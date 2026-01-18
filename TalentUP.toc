@@ -1,6 +1,6 @@
 ## Interface: 120000, 110207
 ## Title: TalentUP
-## Notes: TallentUP automatically learns new talents on Level Up
+## Notes: TalentUP automatically learns new talents on Level Up
 ## Author: eXochron
 ## IconAtlas: LevelUp-Icon-Arrow
 ## Version: @project-version@
