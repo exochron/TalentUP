@@ -6,4 +6,4 @@ Just import a new Talent Build and TalentUP uses that automatically for your nex
 
 You can also simply use the Starter Build. But please keep in mind that this doesn't include Hero Talents. So TalentUP will stop at Level 71.
 
-After reaching your maximum Level you can safely disable this addon, as it doesn't have any more purpose.
+After reaching your maximum Level you can safely disable this addon at the current character, as it doesn't have any more purpose.

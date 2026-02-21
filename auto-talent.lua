@@ -1,6 +1,6 @@
 local _, ADDON = ...
 
-function learn()
+local function learn()
 
     local specID = PlayerUtil.GetCurrentSpecID()
     local treeID = C_ClassTalents.GetTraitTreeForSpec(specID)
@@ -31,7 +31,7 @@ function learn()
         ClassTalentImportExportMixin:ReadLoadoutHeader(importStream)
         local loadoutContent = ClassTalentImportExportMixin:ReadLoadoutContent(importStream, treeID)
 
-        local heroNodeID = nil
+        local heroNodeID
         if not C_ClassTalents.GetActiveHeroTalentSpec() then
             local subTreeIDs, requiredPlayerLevel = C_ClassTalents.GetHeroTalentSpecsForClassSpec(classConfigID, speccID)
             if requiredPlayerLevel >= UnitLevel("player") then
@@ -53,7 +53,7 @@ function learn()
                 local treeNode = C_Traits.GetNodeInfo(classConfigID, nodeID)
 
                 if (heroNodeID and nodeID == heroNodeID) or (treeNode.ID and treeNode.canPurchaseRank and treeNode.isAvailable) then
-                    local entryID = nil
+                    local entryID
                     if loadoutNode.isChoiceNode and loadoutNode.choiceNodeSelection then
                         entryID = treeNode.entryIDs[loadoutNode.choiceNodeSelection]
                     elseif (treeNode.activeEntry) then
